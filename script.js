@@ -8,7 +8,7 @@ let alreadyAnswered = false;
 // LOAD UP SCENARIO!!!
 function loadScenario() {alreadyAnswered = false; const item = scenarios[currentIndex]; document.getElementById("question").innerText = item.q; document.getElementById("result").innerText = "Pick an answer above!";
 const buttonBox = document.getElementById("answer-buttons"); buttonBox.innerHTML = "";
-item.choices.forEach(function(choiceText, index) {const btn = document.createElement("button"); btn.innerText = choiceText; btn.onclick = function() {if (alreadyAnswered) return; if (index === item.correctIndex) {alreadyAnswered = true; score = score + 1; document.getElementById("score").innerText = score; document.getElementById("result").innerText = "Correct! " + item.hint;} else {score = score - 1 document.getElementById("result").innerText = "Not quite! Hint: " + item.hint;}};buttonBox.appendChild(btn);});}
+item.choices.forEach(function(choiceText, index) {const btn = document.createElement("button"); btn.innerText = choiceText; btn.onclick = function() {if (alreadyAnswered) return; if (index === item.correctIndex) {alreadyAnswered = true; score = score + 1; document.getElementById("score").innerText = score; document.getElementById("result").innerText = "Correct! " + item.hint;} else {score = score - 1; document.getElementById("result").innerText = "Not quite! Hint: " + item.hint;}};buttonBox.appendChild(btn);});}
 // INFINITE LOOP!!!!
 function nextScenario() {currentIndex = (currentIndex + 1) % scenarios.length; loadScenario();}
 //Load Scenario1 Right Away
