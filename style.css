@@ -1,0 +1,13 @@
+body {margin: 0; font-family: Arial, sans serif;}
+.navbar {background-color: #009951; color: white; padding: 14px 24px; display: flex; justify-content: space-between; align-items: center;}
+.nav-links button {color: #052e16; text-decoration: none; font-weight: bold; margin-left: 16px; background: none; border: none; cursor: pointer; font-size: 15px;}
+.hero {background-color: #a3f76b; text-align: center; padding: 50px}
+.emerald {color: #009951}
+h2, h3 {font-family: 'Anton', Impact, sans-serif; letter-spacing: 1px;}
+.marker-text {font-family: 'Permanent marker', cursive;}
+.game-box {background-color: #a3f76b; border: 4px solid #00572d; border-radius: 18px; padding: 24px; margin: 24px; text-align: center;}
+.game-box button {background-color: #00572d; color: white; border: none; padding: 12px 20px; margin: 6px; border-radius: 10px; font-size: 16px; font-weight: bold; cursor: pointer;}
+.game-box button:hover {background-color: #009951;}
+.page {display: none;}
+.active-page {display: block;}
+.home-mint {background-color: #dcfce7; min-height: 70vh; padding: 40px 20px; text-align: center;}
