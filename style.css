@@ -7,7 +7,7 @@ h2, h3 {font-family: 'Anton', Impact, sans-serif; letter-spacing: 1px;}
 .marker-text {font-family: 'Permanent marker', cursive;}
 .navbar {background: linear-gradient(90deg, #00572d, #009951); color: white; padding: 16px 32px; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);}
 .nav-links button {color: white; font-weight: bold; margin-left: 14px; background: rgba(255, 255, 255, 0.15); border: none; border-radius: 999px; padding: 8px 16px; cursor: pointer; font-size: 14px; transition: transform 0.15s, background 0.2s;}
-.nav-links button:hover {background: #a3f76b; color: #052e16; transfor: translateY(-2px);}
+.nav-links button:hover {background: #a3f76b; color: #052e16; transfer: translateY(-2px);}
 .nav-links button.active-nav {background: #a3f76b; color: #052e16; box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);}
 .hero {background: linear-gradient(135deg, #a3f76b, #dcfce7); text-align: center; padding: 55px 20px; border-bottom: 4px solid #00572d;}
 .game-box {background-color: white; border: 3px solid #00572d; border-top: 10px solid #009951; border-radius: 22px; padding: 32px; max-width: 680px; margin: 36px auto; text-align: center; box-shadow: 0 14px 30px rgba(0, 87, 45, 0.14);}
