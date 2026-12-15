@@ -1,20 +1,39 @@
-body {margin: 0; font-family: Arial, sans serif;}
-.navbar {background-color: #009951; color: white; padding: 14px 24px; display: flex; justify-content: space-between; align-items: center;}
-.nav-links button {color: #052e16; text-decoration: none; font-weight: bold; margin-left: 16px; background: none; border: none; cursor: pointer; font-size: 15px;}
-.hero {background-color: #a3f76b; text-align: center; padding: 50px}
-.emerald {color: #009951}
-h2, h3 {font-family: 'Anton', Impact, sans-serif; letter-spacing: 1px;}
-.marker-text {font-family: 'Permanent marker', cursive;}
-.navbar {background: linear-gradient(90deg, #00572d, #009951); color: white; padding: 16px 32px; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);}
-.nav-links button {color: white; font-weight: bold; margin-left: 14px; background: rgba(255, 255, 255, 0.15); border: none; border-radius: 999px; padding: 8px 16px; cursor: pointer; font-size: 14px; transition: transform 0.15s, background 0.2s;}
-.nav-links button:hover {background: #a3f76b; color: #052e16; transfer: translateY(-2px);}
-.nav-links button.active-nav {background: #a3f76b; color: #052e16; box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);}
-.hero {background: linear-gradient(135deg, #a3f76b, #dcfce7); text-align: center; padding: 55px 20px; border-bottom: 4px solid #00572d;}
-.game-box {background-color: white; border: 3px solid #00572d; border-top: 10px solid #009951; border-radius: 22px; padding: 32px; max-width: 680px; margin: 36px auto; text-align: center; box-shadow: 0 14px 30px rgba(0, 87, 45, 0.14);}
-.game-box button {background-color: #00572d; color: white; border: none; padding: 13px 22px; margin: 8px; border-radius: 12px; font-size: 16px; font-weight: bold; cursor: pointer; box-shadow: 0 4px 10px rgba(0, 0, 0, 0,1); transition: transform 0.15s, background-color 0.2s;}
-.game-box button:hover:not(:disabled) {background-color: #009951; transform: translateY(-2px);} 
-.page {display: none;}
-.active-page {display: block;}
-.home-mint {background-color: #dcfce7; min-height: 70vh; padding: 40px 20px; text-align: center;}
-.club-link {display: inline-block; background-color: #00572d; color: white; text-decoration: none; padding: 13px 22px; margin: 8px; border-radius: 12px; font-size: 16px; font-weight: bold; box-shadow; 0 4px 10px rgba(0, 0, 0, 0.1); transition: transform 0.15s, background-color 0.2s;}
-.club-link:hover {background-color: #009951; transform: translateY(-2px);}
+<link rel="stylesheet" href="style.css">
+<nav class="navbar">
+  <div class="brand">BizMach!</div>
+  <div class="nav-links">
+    <button id="nav-home" class="active-nav" onclick="openPage('home')">HOME</button>
+    <button id="nav-workspace" onclick="openPage('workspace')">WORKSPACE</button>
+    <button id="nav-games" onclick="openPage('games')">GAMES</button>
+  </div>
+</nav>
+<header class="hero">
+  <h1><span class="emerald">Biz</span>Mach!</h1>
+  <p class="marker-text">Business like Mach 1, 2, 3.</p>
+</header>
+<!--HOME PAGE-->
+<section id="home" class="page active-page home-mint">
+  <h2 style= "text-align:center;">Home: Welcome to BizMach.com!</h2>
+  <p style= "text-align:center;">Click <strong>GAMES</strong> in the top bar to play Start-Up Scenarios, Price It Right, or Highs and Lows; or <strong>WORKSPACE</strong> to build! Also use:</p>
+<!--CLUB LINKS-->
+  <div class="link-row">
+  <a href="https://sportsyou.com" target="_blank" class="club-link">SportsYou</a>
+  <a href="https://cfisd.schoology.com" target="_blank" class="club-link">Schoology</a>
+  <a href="https://www.canva.com/folder/FAHad2V_WAM" target="_blank" class="club-link">Canva</a>
+  <a href="https://meet.google.com/ztg-dpgi-pno" target="_blank" class="club-link">Google Meet</a>
+  </div>
+</section>  
+<!--GAMES (HIDDEN UNTIL CLICKED ON NAV BAR-->
+<section id="games" class="page home-mint">
+  <div class="game-box">
+  <h2>START-UP SCENARIOS - Score: <span id="score">0</span></h2>
+  <p id="question"></p>
+    <div id="answer-buttons"></div>
+  <p id="result">Pick an answer above!</p>
+    <button id="next-btn" onclick="nextScenario()">Next &rarr;</button>
+    <button id="restart-btn" onclick="restartGame()" style="display:none;">Play Again &#8635;</button>
+  </div>
+</section>
+<section id="workspace" class="page home-mint">
+</section>
+<script src="script.js"></script>
